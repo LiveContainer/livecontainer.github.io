@@ -36,7 +36,8 @@ const sidebars = {
         'guides/multiple-livecontainers',
         'guides/multitask',
         'guides/lock-app',
-        'guides/refresh-verification'
+        'guides/refresh-verification',
+        'guides/install-localdevvpn',
       ],
     },
     {
