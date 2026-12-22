@@ -8,11 +8,17 @@ sidebar_position: 100
 
 [LocalDevVPN](https://github.com/jkcoxson/LocalDevVPN) 可以使得设备可以和自己通信，可用于刷新/安装App/启用JIT。 不过你可能听说了，最近苹果把LocalDevVPN下架了。本教程将带你安装LocalDevVPN。
 
-你可以直接使用 3uFPSync 方法进行安装，但我还是保留了 i4Tools 可作为一个选择。
+~~你可以直接使用 3uFPSync 方法进行安装，但我还是保留了 i4Tools 可作为一个选择。~~
 
 ## 前言
 
 基于最近 [对FairPlay的研究](https://github.com/EthanArbuckle/fairplay-decrypt), 人们发现了一种可以利用公开凭证更改App所有者的方法，可以使得像LocalDevVPN这样被下架的App也可以像AppStore上的App一样正常安装。
+
+<details>
+<summary>方法 1: 3uFPSync (暂不可用) </summary>
+:::warning
+3uTools 关闭了他们的凭证同步服务器, 所以此方法目前不可用。
+:::
 
 ## 方法 1: 3uFPSync
 
@@ -32,6 +38,7 @@ python run.py
 ```
 然后 LocalDevVPN 应该就已经安装到你的设备上了。
 
+</details>
 
 ## 方法 2: 爱思助手
 1. 在你的设备上打开此教程，然后点击下面的按钮来在你的设备安装 LocalDevVPN ipa (爱思助手凭证) 。

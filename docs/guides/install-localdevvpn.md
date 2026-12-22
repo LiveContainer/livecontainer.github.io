@@ -8,11 +8,17 @@ sidebar_position: 100
 
 [LocalDevVPN](https://github.com/jkcoxson/LocalDevVPN) is a VPN app that allows your device to talk to itself, and is essential to on-device app installing, app refreshing, and JIT enabling. Unfortunately, as you've probably heard recently, it was removed from App Store by Apple. This guide will walk you through how to install it on your device.
 
-You may directly use 3uFPSync instaed of installing i4Tools, but I still list it as an option.
+~~You may directly use 3uFPSync instaed of installing i4Tools, but I still list it as an option.~~
 
 ## Preliminary
 
 Thanks to recent [researches into FairPlay](https://github.com/EthanArbuckle/fairplay-decrypt), a way was found to *re-personalize* encrypted apps using public credentials, which allow AppStore-delisted apps like LocalDevVPN to be installed to your device as if it were installed from AppStore.
+
+<details>
+<summary>Method 1: 3uFPSync (not working) </summary>
+:::warning
+3uTools has shutdown their sync server, so the 3uFPSync method won't work at this point.
+:::
 
 ## Method 1: 3uFPSync
 
@@ -32,11 +38,11 @@ python run.py
 ```
 
 Then LocalDevVPN should be installed to your device.
-
+</details>
 
 ## Method 2: i4Tools (爱思助手)
 :::note
-Even though i4Tools and 3uTools are basically the same app, 3uTools can no longer install their store app onto your device, so only i4Tools can be used. Please be informed that i4Tools, like 3uTools, also sends a lot of telemetry data so use this method if you don't care about that.
+Even though i4Tools and 3uTools are basically the same app, 3uTools can no longer install their store app onto your device, so only i4Tools can be used. Please be informed that i4Tools, like 3uTools, also sends a lot of telemetry data. So use this method if you don't care about that.
 :::
 1. Open this guide on your device and tap the button below to install the re-personalized LocalDevVPN (i4Tools credential) ipa to your device.
     <p>
